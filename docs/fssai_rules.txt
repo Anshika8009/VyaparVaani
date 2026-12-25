@@ -1,0 +1,14 @@
+[Clause 1: Basic Registration Eligibility]
+Petty Food Business Operators (FBOs) with an annual turnover of up to Rs. 12 Lakh are eligible for FSSAI Basic Registration (Form A). This includes home kitchens, tiffin services, and small street vendors operating within a single state. The standard government fee is Rs. 100 per year.
+
+[Clause 2: State License Eligibility]
+Food businesses with an annual turnover above Rs. 12 Lakh and up to Rs. 20 Crore operating within a single state must apply for an FSSAI State License (Form B). The fee depends on the category of business.
+
+[Clause 3: Multi-State Operations & Central License]
+Any food business operating in more than one state, or with an annual turnover exceeding Rs. 20 Crore, or involved in e-commerce/import-export, requires a Central License from FSSAI.
+
+[Clause 4: Cloud Kitchen / Home Kitchen NOC]
+If the food preparation premise is a rented space, a No Objection Certificate (NOC) from the landlord along with a valid Rent Agreement and Electricity/Water bill is required as address proof.
+
+[Clause 5: Privacy & Official Portal]
+VyaparVaani is a mock drafting and guidance aid. Actual applications must be submitted only on the official FoSCoS portal (foscos.fssai.gov.in). Users should never share Aadhaar numbers, OTPs, or bank passwords on third-party tools.
